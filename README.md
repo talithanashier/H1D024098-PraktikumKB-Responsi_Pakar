@@ -1,7 +1,7 @@
 # 🧠 Sistem Pakar Kebutuhan Tubuh
 
 
-* **Nama**: Talitha Nashier
+* **Nama**: Talitha Maharani Nashier
 * **NIM**: H1D024098
 * **Shift Baru**: C
 
