@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hasil</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="panel glass">
+
+<h2>🎯 Rekomendasi Kebutuhan Tubuh</h2>
+
+<h3>Rekomendasi Utama</h3>
+<ul>
+{% for r in rekomendasi %}
+<li>{{ r }}</li>
+{% endfor %}
+</ul>
+
+<h3>Saran Nutrisi & Aktivitas</h3>
+<ul>
+{% for s in saran %}
+<li>{{ s }}</li>
+{% endfor %}
+</ul>
+
+<h3>Kebiasaan yang Perlu Diperhatikan</h3>
+<ul>
+{% for k in kebiasaan %}
+<li>{{ k }}</li>
+{% endfor %}
+</ul>
+
+<a href="/konsultasi" class="btn">Ulangi Konsultasi</a>
+<a href="/" class="btn secondary">Beranda</a>
+
+</div>
+
+</body>
+</html>

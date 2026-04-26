@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Konsultasi</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<form action="/hasil" method="POST" class="panel glass">
+
+<h2>Konsultasi Kebutuhan Tubuh</h2>
+<p>Jawab beberapa pertanyaan berikut agar sistem bisa memberi rekomendasi yang lebih sesuai.</p>
+
+<label>1. Tujuan utama kamu?</label>
+<select name="tujuan">
+  <option value="naik">Menaikkan Berat Badan</option>
+  <option value="turun">Menurunkan Berat Badan</option>
+  <option value="jaga">Menjaga Berat Badan</option>
+</select>
+
+<label>2. Pola makan kamu teratur?</label>
+<select name="makan">
+  <option value="ya">Ya</option>
+  <option value="tidak">Tidak</option>
+</select>
+
+<label>3. Aktivitas fisik harian kamu?</label>
+<select name="aktivitas">
+  <option value="rendah">Rendah</option>
+  <option value="sedang">Sedang</option>
+  <option value="tinggi">Tinggi</option>
+</select>
+
+<label>4. Apakah kamu sering merasa lelah?</label>
+<select name="lelah">
+  <option value="ya">Ya</option>
+  <option value="tidak">Tidak</option>
+</select>
+
+<label>5. Apakah kamu sering makan junk food?</label>
+<select name="junk">
+  <option value="ya">Ya</option>
+  <option value="tidak">Tidak</option>
+</select>
+
+<label>6. Apakah kamu sering melewatkan sarapan?</label>
+<select name="sarapan">
+  <option value="ya">Ya</option>
+  <option value="tidak">Tidak</option>
+</select>
+
+<label>7. Apakah kamu cukup minum air putih?</label>
+<select name="air">
+  <option value="cukup">Cukup</option>
+  <option value="kurang">Kurang</option>
+</select>
+
+<label>8. Durasi tidur kamu?</label>
+<select name="tidur">
+  <option value="kurang">Kurang dari 6 jam</option>
+  <option value="cukup">6–8 jam</option>
+  <option value="lebih">Lebih dari 8 jam</option>
+</select>
+
+<label>9. Apakah kamu sering ngemil malam?</label>
+<select name="ngemil">
+  <option value="ya">Ya</option>
+  <option value="tidak">Tidak</option>
+</select>
+
+<label>10. Apakah kamu suka olahraga?</label>
+<select name="olahraga">
+  <option value="ya">Ya</option>
+  <option value="tidak">Tidak</option>
+</select>
+
+<label>11. Jenis makanan yang paling sering kamu konsumsi?</label>
+<select name="makanan">
+  <option value="seimbang">Nasi, lauk, sayur, buah cukup seimbang</option>
+  <option value="karbo">Lebih banyak karbohidrat</option>
+  <option value="lemak">Lebih banyak gorengan/lemak</option>
+  <option value="protein">Lebih banyak protein</option>
+</select>
+
+<label>12. Kondisi energi saat belajar/aktivitas?</label>
+<select name="energi">
+  <option value="stabil">Stabil</option>
+  <option value="mudah_turun">Mudah turun</option>
+  <option value="lemas">Sering lemas</option>
+</select>
+
+<button type="submit" class="btn">Lihat Rekomendasi</button>
+<a href="/" class="btn secondary">Kembali</a>
+
+</form>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
